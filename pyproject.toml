@@ -114,7 +114,7 @@ dependencies = [ # Optional
   "streamlit==1.27.0",
   "selenium==4.14.0",
   "openai==1.3.5",
-  "Pillow==9.5.0",
+  "Pillow==12.3.0",
 ]
 
 # List additional groups of dependencies here (e.g. development
@@ -203,7 +203,7 @@ python-dotenv = "1.0.0"
 streamlit = "1.27.0"
 selenium = "4.14.0"
 openai = "1.3.5"
-Pillow = "9.5.0"
+Pillow = "12.3.0"
 
 
 [build-system]
